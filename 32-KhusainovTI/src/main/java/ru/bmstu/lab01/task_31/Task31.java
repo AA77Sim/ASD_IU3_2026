@@ -6,6 +6,7 @@
 
 package ru.bmstu.lab01.task_31;
 
+import java.math.BigInteger;
 import java.util.Scanner;
 
 /** Решение задачи 31. */
@@ -37,10 +38,11 @@ public class Task31 {
      * @param secondNumbers второй массив
      * @return скалярное произведение
      */
-    public static long calculateScalarProduct(int[] firstNumbers, int[] secondNumbers) {
-        long result = 0;
+    public static BigInteger calculateScalarProduct(int[] firstNumbers, int[] secondNumbers) {
+        BigInteger result = BigInteger.ZERO;
         for (int index = 0; index < firstNumbers.length; index++) {
-            result = result + (long) firstNumbers[index] * secondNumbers[index];
+            long product = (long) firstNumbers[index] * secondNumbers[index];
+            result = result.add(BigInteger.valueOf(product));
         }
         return result;
     }
