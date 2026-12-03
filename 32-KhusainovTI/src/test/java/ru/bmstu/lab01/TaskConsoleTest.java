@@ -80,10 +80,24 @@ class TaskConsoleTest {
     }
 
     @Test
+    void shouldPrintSumOfSquaresAboveLongMaximum() {
+        String input = "3\n2000000000 2000000000 2000000000\n";
+        String output = runTask(input, () -> Task27.main(new String[0]));
+        assertEquals("12000000000000000000" + System.lineSeparator(), output);
+    }
+
+    @Test
     void shouldReadBothArraysAndPrintLargeScalarProduct() {
         String input = "2\n50000 -60000\n50000 -10000\n";
         String output = runTask(input, () -> Task31.main(new String[0]));
         assertEquals("3100000000" + System.lineSeparator(), output);
+    }
+
+    @Test
+    void shouldPrintScalarProductAboveLongMaximum() {
+        String input = "2\n-2147483648 -2147483648\n-2147483648 -2147483648\n";
+        String output = runTask(input, () -> Task31.main(new String[0]));
+        assertEquals("9223372036854775808" + System.lineSeparator(), output);
     }
 
     @Test
