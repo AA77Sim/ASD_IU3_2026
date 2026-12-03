@@ -6,6 +6,7 @@
 
 package ru.bmstu.lab01.task_27;
 
+import java.math.BigInteger;
 import java.util.Scanner;
 
 /** Решение задачи 27. */
@@ -32,11 +33,12 @@ public class Task27 {
      * @param numbers массив целых чисел
      * @return сумма квадратов
      */
-    public static long calculateSumOfSquares(int[] numbers) {
-        long sum = 0;
+    public static BigInteger calculateSumOfSquares(int[] numbers) {
+        BigInteger sum = BigInteger.ZERO;
         for (int index = 0; index < numbers.length; index++) {
             long number = numbers[index];
-            sum = sum + number * number;
+            long square = number * number;
+            sum = sum.add(BigInteger.valueOf(square));
         }
         return sum;
     }
