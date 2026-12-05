@@ -12,6 +12,7 @@
         <module>00-example-module</module>
         <module>31-Fedyuk</module>
         <module>31-Gabitov</module>
+        <module>31-Ryzhilo</module>
     </modules>
 
     <properties>
