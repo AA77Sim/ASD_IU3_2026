@@ -10,8 +10,17 @@
     <packaging>pom</packaging>
     <modules>
         <module>31-Olenichev-module</module>
+        <module>00-example-module</module>
+        <module>32-KhusainovTI</module>
+        <module>31-Surikov</module>
+        <module>31-Ryabihin</module>
+        <module>33B-Pitikova</module>
+        <module>31-Rogov</module>
+        <module>31-Fedyuk</module>
+        <module>31-Gabitov</module>
+        <module>31-Ryzhilo</module>
+        <module>Kopeykin_33</module>
     </modules>
-
     <properties>
         <maven.compiler.source>23</maven.compiler.source>
         <maven.compiler.target>23</maven.compiler.target>
